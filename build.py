@@ -139,8 +139,8 @@ PRIVACY_JA = f'''  <p class="small">制定日：{ENACTED_JA}</p>
   <section aria-labelledby="urls">
     <h2 id="urls">4. URL のプレビュー</h2>
     <ul>
-      <li>URL を登録すると、タイトルと画像を表示するために、本アプリはお使いの iPhone からその URL の先のページ（転送先と画像の配信元を含む）に直接アクセスします。</li>
-      <li>アプリの 設定 › プレビューを取得しない をオンにすると、このアクセスをしません。</li>
+      <li>URL を入力したときや、ほかのアプリから共有したとき（保存する前を含みます）、タイトルと画像を表示するために、本アプリはお使いの iPhone からその URL の先のページ（転送先と画像の配信元を含む）に直接アクセスします。</li>
+      <li>アプリの 設定 › URL のプレビューを取得 をオフにすると、このアクセスをしません。URL は保存できます。</li>
     </ul>
   </section>
   <section aria-labelledby="share">
@@ -218,7 +218,7 @@ PRIVACY_EN = f'''  <p class="small">Effective: {ENACTED_EN}</p>
   </section>
   <section aria-labelledby="urls">
     <h2 id="urls">4. URL previews</h2>
-    <p>When you add a URL, the App connects from your iPhone directly to that page (including redirects and image hosts) to get its title and image. Turn on “Don’t fetch previews” in the App’s settings to stop this.</p>
+    <p>When you enter a URL or share one from another app (including before you save it), the App connects from your iPhone directly to that page (including redirects and image hosts) to get its title and image. Turn off “Fetch Link Previews” in the App’s settings to stop this. You can still save URLs.</p>
   </section>
   <section aria-labelledby="share">
     <h2 id="share">5. Sharing</h2>
